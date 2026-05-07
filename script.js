@@ -30,7 +30,7 @@ console.log(age2);
 // greet();
 
 function anyname(){
-    alert(" Cant you read? ")
+    alert(" Why did you click me? ")
 }
 
 let firstName = "Devin";
@@ -39,3 +39,10 @@ let age3 = 21;
 console.log(firstName + " is " + age3 + " years old.");
 
 
+function showInput() {
+    alert(userInput.value);
+}
+
+function changeText() {
+    message.innerText = "Aww man!! Why did you click me?!?!";
+}
